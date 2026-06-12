@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tetris — Luna Build</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-wrapper">
+    <div class="left-panel">
+      <h1>🎮 TETRIS</h1>
+      <div class="info-box">
+        <div class="label">Pontuação</div>
+        <div id="score" class="value">0</div>
+      </div>
+      <div class="info-box">
+        <div class="label">Nível</div>
+        <div id="level" class="value">1</div>
+      </div>
+      <div class="info-box">
+        <div class="label">Linhas</div>
+        <div id="lines" class="value">0</div>
+      </div>
+      <div class="info-box next-box">
+        <div class="label">Próxima</div>
+        <canvas id="next-canvas" width="120" height="120"></canvas>
+      </div>
+      <div class="controls-info">
+        <div class="label">Controles</div>
+        <ul>
+          <li>⬅️ ➡️ Mover</li>
+          <li>⬆️ Rotacionar</li>
+          <li>⬇️ Acelerar</li>
+          <li>Space Queda Rápida</li>
+          <li>P Pausar</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="center-panel">
+      <canvas id="game-canvas" width="300" height="600"></canvas>
+      <div id="overlay" class="overlay hidden">
+        <div class="overlay-content">
+          <h2 id="overlay-title">PAUSADO</h2>
+          <p id="overlay-subtitle">Pressione P para continuar</p>
+          <button id="btn-new-game" class="btn">Novo Jogo</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="right-panel">
+      <button id="btn-start" class="btn btn-primary">▶️ Iniciar</button>
+      <button id="btn-pause" class="btn">⏸️ Pausar</button>
+      <button id="btn-reset" class="btn btn-danger">🔄 Reiniciar</button>
+      <div class="mobile-controls">
+        <div class="label">Mobile</div>
+        <div class="d-pad">
+          <button id="btn-left" class="dpad-btn">⬅️</button>
+          <button id="btn-rotate" class="dpad-btn">🔄</button>
+          <button id="btn-right" class="dpad-btn">➡️</button>
+        </div>
+        <div class="action-row">
+          <button id="btn-down" class="dpad-btn wide">⬇️ Queda</button>
+          <button id="btn-drop" class="dpad-btn wide">⏬ Hard Drop</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
